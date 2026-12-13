@@ -80,7 +80,7 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 28,
+    "views": 31,
     "published_at": "2026-12-10T15:45:03.772484+00:00"
   },
   {
@@ -92,7 +92,7 @@
     "visual_style": "warm_amber_noir",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 11,
+    "views": 13,
     "published_at": "2026-12-11T15:45:22.391854+00:00"
   },
   {
@@ -104,7 +104,19 @@
     "visual_style": "high_contrast_neo_noir",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 19,
     "published_at": "2026-12-12T15:44:39.373924+00:00"
+  },
+  {
+    "video_id": "mran4GWV154",
+    "title": "The Auctioneer’s Secret Serial Number 📜 #Shorts",
+    "pillar": "hidden_identity_drama",
+    "topic": "auction-wristwatch-reveal",
+    "cast_archetype": "red_haired_paramedic_m",
+    "visual_style": "golden_hour_anamorphic",
+    "voice_profile": "guy_noir",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-13T15:44:31.990763+00:00"
   }
 ]
