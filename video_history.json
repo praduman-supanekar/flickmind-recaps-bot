@@ -104,7 +104,7 @@
     "visual_style": "high_contrast_neo_noir",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 19,
+    "views": 34,
     "published_at": "2026-12-12T15:44:39.373924+00:00"
   },
   {
@@ -116,7 +116,19 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "guy_noir",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 28,
     "published_at": "2026-12-13T15:44:31.990763+00:00"
+  },
+  {
+    "video_id": "AUGJhpwlNiA",
+    "title": "The Auction's Engraved Silver Pen Flip the Deal 🖊️ #Shorts",
+    "pillar": "survival_mindgame",
+    "topic": "engraved-pen-auction-flip",
+    "cast_archetype": "silver_fox_auditor_m",
+    "visual_style": "warm_amber_noir",
+    "voice_profile": "steffan_thriller",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-14T15:44:59.866879+00:00"
   }
 ]
