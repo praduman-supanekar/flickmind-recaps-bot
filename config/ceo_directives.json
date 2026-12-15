@@ -1,16 +1,17 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-15T11:01:04Z",
+  "updated_utc": "2026-12-15T16:31:16Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "16 videos baseline",
+  "confidence_reason": "17 videos baseline",
   "latest_verdict": "NORMAL",
-  "slop_risk": "LOW",
-  "latest_views": 10,
-  "avg_views": 42.8,
+  "slop_risk": "MEDIUM",
+  "latest_views": 0,
+  "avg_views": 40.3,
   "banned_topics": [
     "saves",
-    "observation"
+    "observation",
+    "number"
   ],
   "winner_hooks": [],
   "avoid_lessons": [
@@ -18,7 +19,8 @@
     "AUTO-BAN REPEATED TITLES: Do NOT reuse One Observation Saves Him 😱 | patterns: one observation saves, observation saves him",
     "CEO Watchdog: Stop repeating overused terms (saves, observation) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: 3 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
-    "CEO Watchdog: Stop repeating overused terms (observation, saves) seen in >=3 of last 10 uploads."
+    "CEO Watchdog: Stop repeating overused terms (observation, saves) seen in >=3 of last 10 uploads.",
+    "CEO Watchdog: Stop repeating overused terms (number) seen in >=3 of last 10 uploads."
   ],
   "radar_hint": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
   "radar_opportunity": {
@@ -27,16 +29,16 @@
     "top_outliers": [
       {
         "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-        "views": 494026,
-        "views_per_hour": 45.6,
-        "outlier_multiplier": 19.69,
+        "views": 494055,
+        "views_per_hour": 45.5,
+        "outlier_multiplier": 18.95,
         "source_handle": "@StoryRecapped"
       },
       {
         "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-        "views": 381082,
+        "views": 381203,
         "views_per_hour": 38.1,
-        "outlier_multiplier": 15.19,
+        "outlier_multiplier": 14.62,
         "source_handle": "@StoryRecapped"
       }
     ],
