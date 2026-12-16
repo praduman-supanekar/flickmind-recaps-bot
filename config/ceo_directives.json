@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-15T16:31:16Z",
+  "updated_utc": "2026-12-16T11:01:35Z",
   "channel": "FlickMind",
   "confidence": 0.9,
   "confidence_reason": "17 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "MEDIUM",
-  "latest_views": 0,
-  "avg_views": 40.3,
+  "latest_views": 2,
+  "avg_views": 40.4,
   "banned_topics": [
     "saves",
     "observation",
@@ -29,17 +29,17 @@
     "top_outliers": [
       {
         "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-        "views": 494055,
+        "views": 494130,
         "views_per_hour": 45.5,
-        "outlier_multiplier": 18.95,
+        "outlier_multiplier": 16.58,
         "source_handle": "@StoryRecapped"
       },
       {
-        "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-        "views": 381203,
-        "views_per_hour": 38.1,
-        "outlier_multiplier": 14.62,
-        "source_handle": "@StoryRecapped"
+        "title": "Finished GTA 6? Do This Next (4 Things It Unlocks)",
+        "views": 422583,
+        "views_per_hour": 6142.2,
+        "outlier_multiplier": 14.18,
+        "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
