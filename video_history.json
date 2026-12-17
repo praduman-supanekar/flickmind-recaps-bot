@@ -128,7 +128,7 @@
     "visual_style": "warm_amber_noir",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 10,
+    "views": 11,
     "published_at": "2026-12-14T15:44:59.866879+00:00"
   },
   {
@@ -152,7 +152,19 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 2,
     "published_at": "2026-12-16T15:44:44.804257+00:00"
+  },
+  {
+    "video_id": "8FbF2kzzKS4",
+    "title": "The Parcel with the Wrong Barcode 📦 #Shorts",
+    "pillar": "delivery_mystery",
+    "topic": "parcel-wrong-barcode-mystery",
+    "cast_archetype": "south_asian_surgeon_f",
+    "visual_style": "overcast_scandi_daylight",
+    "voice_profile": "steffan_thriller",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-17T15:44:31.280844+00:00"
   }
 ]
