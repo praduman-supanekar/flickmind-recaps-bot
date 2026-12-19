@@ -164,7 +164,7 @@
     "visual_style": "overcast_scandi_daylight",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 6,
+    "views": 5,
     "published_at": "2026-12-17T15:44:31.280844+00:00"
   },
   {
@@ -176,7 +176,19 @@
     "visual_style": "high_contrast_neo_noir",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 1,
     "published_at": "2026-12-18T15:44:46.143568+00:00"
+  },
+  {
+    "video_id": "PfB91OcgjwA",
+    "title": "The Mismatched Locket That Exposed the Real Investigator 🔎 #Shorts",
+    "pillar": "hidden_identity_drama",
+    "topic": "mismatched-locket-identity-twist",
+    "cast_archetype": "east_asian_architect_f",
+    "visual_style": "golden_hour_anamorphic",
+    "voice_profile": "guy_noir",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-19T15:44:14.014033+00:00"
   }
 ]
