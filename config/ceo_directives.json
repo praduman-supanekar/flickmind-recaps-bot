@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-19T11:01:48Z",
+  "updated_utc": "2026-12-20T11:01:46Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "20 videos baseline",
+  "confidence_reason": "21 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "HIGH",
-  "latest_views": 1,
-  "avg_views": 34.8,
+  "latest_views": 3,
+  "avg_views": 33.3,
   "banned_topics": [
     "saves",
     "observation",
@@ -31,16 +31,16 @@
     "top_outliers": [
       {
         "title": "4 Secrets Rockstar Hid in GTA 6",
-        "views": 965821,
-        "views_per_hour": 11063.2,
-        "outlier_multiplier": 37.15,
+        "views": 1025507,
+        "views_per_hour": 9213.9,
+        "outlier_multiplier": 49.73,
         "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
       },
       {
         "title": "How to Get a Pet Tiger for Free in GTA 6",
-        "views": 608118,
-        "views_per_hour": 16003.1,
-        "outlier_multiplier": 23.39,
+        "views": 853200,
+        "views_per_hour": 13761.3,
+        "outlier_multiplier": 41.37,
         "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
       }
     ],
