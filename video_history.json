@@ -212,7 +212,7 @@
     "visual_style": "high_contrast_neo_noir",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 1,
+    "views": 2,
     "published_at": "2026-12-21T15:44:38.609465+00:00"
   },
   {
@@ -224,7 +224,19 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 2,
     "published_at": "2026-12-22T15:44:56.931747+00:00"
+  },
+  {
+    "video_id": "kDDV0Th6DlM",
+    "title": "The Misprinted Provenance Certificate That Exposed the Mastermind 📜 #Shorts",
+    "pillar": "hidden_identity_drama",
+    "topic": "misprinted-provenance-certificate-twist",
+    "cast_archetype": "south_asian_surgeon_f",
+    "visual_style": "overcast_scandi_daylight",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-23T15:54:56.989271+00:00"
   }
 ]
