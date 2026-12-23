@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-22T11:01:19Z",
+  "updated_utc": "2026-12-23T11:01:10Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "23 videos baseline",
+  "confidence_reason": "24 videos baseline",
   "latest_verdict": "NORMAL",
-  "slop_risk": "HIGH",
-  "latest_views": 1,
-  "avg_views": 30.5,
+  "slop_risk": "MEDIUM",
+  "latest_views": 2,
+  "avg_views": 29.4,
   "banned_topics": [
     "saves",
     "observation",
@@ -22,26 +22,27 @@
     "CEO Watchdog: 3 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
     "CEO Watchdog: Stop repeating overused terms (observation, saves) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (number) seen in >=3 of last 10 uploads.",
-    "CEO Watchdog: Stop repeating overused terms (auction, number) seen in >=3 of last 10 uploads."
+    "CEO Watchdog: Stop repeating overused terms (auction, number) seen in >=3 of last 10 uploads.",
+    "CEO Watchdog: Stop repeating overused terms (auction) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
+  "radar_hint": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
   "radar_opportunity": {
     "niche_label": "Movie Recaps & Plot Twist Breakdowns",
-    "recommended_angle": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
+    "recommended_angle": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
     "top_outliers": [
       {
-        "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-        "views": 494626,
-        "views_per_hour": 44.9,
-        "outlier_multiplier": 21.82,
-        "source_handle": "@StoryRecapped"
+        "title": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
+        "views": 4747179,
+        "views_per_hour": 36404.7,
+        "outlier_multiplier": 160.5,
+        "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
       },
       {
-        "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-        "views": 383931,
-        "views_per_hour": 37.7,
-        "outlier_multiplier": 16.93,
-        "source_handle": "@StoryRecapped"
+        "title": "Avengers Doomsday Ending Explained + Easter Eggs You Missed!",
+        "views": 3604851,
+        "views_per_hour": 23392.9,
+        "outlier_multiplier": 121.88,
+        "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
