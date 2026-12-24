@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-23T11:01:10Z",
+  "updated_utc": "2026-12-24T11:01:07Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "24 videos baseline",
+  "confidence_reason": "25 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "MEDIUM",
-  "latest_views": 2,
-  "avg_views": 29.4,
+  "latest_views": 1,
+  "avg_views": 28.2,
   "banned_topics": [
     "saves",
     "observation",
@@ -25,24 +25,24 @@
     "CEO Watchdog: Stop repeating overused terms (auction, number) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (auction) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
+  "radar_hint": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
   "radar_opportunity": {
     "niche_label": "Movie Recaps & Plot Twist Breakdowns",
-    "recommended_angle": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
+    "recommended_angle": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
     "top_outliers": [
       {
-        "title": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
-        "views": 4747179,
-        "views_per_hour": 36404.7,
-        "outlier_multiplier": 160.5,
-        "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
+        "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
+        "views": 3511953,
+        "views_per_hour": 11216.7,
+        "outlier_multiplier": 39.02,
+        "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       },
       {
-        "title": "Avengers Doomsday Ending Explained + Easter Eggs You Missed!",
-        "views": 3604851,
-        "views_per_hour": 23392.9,
-        "outlier_multiplier": 121.88,
-        "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
+        "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
+        "views": 2731981,
+        "views_per_hour": 7123.8,
+        "outlier_multiplier": 30.36,
+        "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
