@@ -164,7 +164,7 @@
     "visual_style": "overcast_scandi_daylight",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 5,
+    "views": 7,
     "published_at": "2026-12-17T15:44:31.280844+00:00"
   },
   {
@@ -236,7 +236,19 @@
     "visual_style": "overcast_scandi_daylight",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 1,
     "published_at": "2026-12-23T15:54:56.989271+00:00"
+  },
+  {
+    "video_id": "3aQ06Z_H9rc",
+    "title": "The Lever with 03/12/1998 Engraving Traps Them 😱 #Shorts",
+    "pillar": "locked_room_thriller",
+    "topic": "lever-engraving-cable-car-twist",
+    "cast_archetype": "silver_fox_auditor_m",
+    "visual_style": "high_contrast_neo_noir",
+    "voice_profile": "steffan_thriller",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-24T15:45:00.372011+00:00"
   }
 ]
