@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-25T11:01:15Z",
+  "updated_utc": "2026-12-26T11:01:05Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "26 videos baseline",
+  "confidence_reason": "27 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 2,
-  "avg_views": 27.3,
+  "latest_views": 1,
+  "avg_views": 26.3,
   "banned_topics": [
     "saves",
     "observation",
@@ -32,16 +32,16 @@
     "top_outliers": [
       {
         "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-        "views": 3532311,
-        "views_per_hour": 10478.5,
-        "outlier_multiplier": 33.2,
+        "views": 3542872,
+        "views_per_hour": 9811.3,
+        "outlier_multiplier": 33.28,
         "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       },
       {
         "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-        "views": 2735334,
-        "views_per_hour": 6712.5,
-        "outlier_multiplier": 25.71,
+        "views": 2736506,
+        "views_per_hour": 6341.8,
+        "outlier_multiplier": 25.7,
         "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       }
     ],
