@@ -272,7 +272,7 @@
     "visual_style": "overcast_scandi_daylight",
     "voice_profile": "steffan_thriller",
     "vision_slop_risk": "unknown",
-    "views": 2,
+    "views": 3,
     "published_at": "2026-12-26T15:44:54.280443+00:00"
   },
   {
@@ -296,7 +296,19 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 1,
     "published_at": "2026-12-28T15:44:22.820309+00:00"
+  },
+  {
+    "video_id": "We3pA43j5ww",
+    "title": "The Wrong Ticket Stub Uncovers the Killer 🚂 #Shorts",
+    "pillar": "hidden_identity_drama",
+    "topic": "rainy-train-ticket-twist",
+    "cast_archetype": "silver_fox_auditor_m",
+    "visual_style": "warm_amber_noir",
+    "voice_profile": "guy_noir",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-29T15:44:22.821958+00:00"
   }
 ]
