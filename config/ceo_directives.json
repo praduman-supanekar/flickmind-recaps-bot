@@ -1,19 +1,20 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-29T11:01:38Z",
+  "updated_utc": "2026-12-30T11:01:30Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "30 videos baseline",
+  "confidence_reason": "31 videos baseline",
   "latest_verdict": "NORMAL",
-  "slop_risk": "MEDIUM",
+  "slop_risk": "HIGH",
   "latest_views": 1,
-  "avg_views": 23.9,
+  "avg_views": 23.1,
   "banned_topics": [
     "saves",
     "observation",
     "number",
     "auction",
-    "traps"
+    "traps",
+    "wrong"
   ],
   "winner_hooks": [],
   "avoid_lessons": [
@@ -25,7 +26,8 @@
     "CEO Watchdog: Stop repeating overused terms (number) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (auction, number) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (auction) seen in >=3 of last 10 uploads.",
-    "CEO Watchdog: Stop repeating overused terms (traps) seen in >=3 of last 10 uploads."
+    "CEO Watchdog: Stop repeating overused terms (traps) seen in >=3 of last 10 uploads.",
+    "CEO Watchdog: Stop repeating overused terms (wrong, traps) seen in >=3 of last 10 uploads."
   ],
   "radar_hint": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
   "radar_opportunity": {
@@ -34,16 +36,16 @@
     "top_outliers": [
       {
         "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-        "views": 3558479,
-        "views_per_hour": 8216.3,
-        "outlier_multiplier": 39.42,
+        "views": 3559255,
+        "views_per_hour": 7786.6,
+        "outlier_multiplier": 39.4,
         "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       },
       {
         "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-        "views": 2737203,
-        "views_per_hour": 5436.4,
-        "outlier_multiplier": 30.32,
+        "views": 2737380,
+        "views_per_hour": 5189.3,
+        "outlier_multiplier": 30.3,
         "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
       }
     ],
