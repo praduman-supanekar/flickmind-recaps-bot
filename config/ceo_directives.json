@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-30T11:01:30Z",
+  "updated_utc": "2026-12-31T11:01:30Z",
   "channel": "FlickMind",
   "confidence": 0.9,
-  "confidence_reason": "31 videos baseline",
+  "confidence_reason": "32 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "HIGH",
   "latest_views": 1,
-  "avg_views": 23.1,
+  "avg_views": 22.4,
   "banned_topics": [
     "saves",
     "observation",
@@ -29,24 +29,24 @@
     "CEO Watchdog: Stop repeating overused terms (traps) seen in >=3 of last 10 uploads.",
     "CEO Watchdog: Stop repeating overused terms (wrong, traps) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
+  "radar_hint": "Couple's night  #movie #recap #film #movieclips #series #drama #romantic #comedy #romanticcomedy",
   "radar_opportunity": {
     "niche_label": "Movie Recaps & Plot Twist Breakdowns",
-    "recommended_angle": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
+    "recommended_angle": "Couple's night  #movie #recap #film #movieclips #series #drama #romantic #comedy #romanticcomedy",
     "top_outliers": [
       {
-        "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-        "views": 3559255,
-        "views_per_hour": 7786.6,
-        "outlier_multiplier": 39.4,
-        "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
+        "title": "Couple's night  #movie #recap #film #movieclips #series #drama #romantic #comedy #romanticcomedy",
+        "views": 2387868,
+        "views_per_hour": 9014.2,
+        "outlier_multiplier": 287.33,
+        "source_handle": "UCKxuUF0lC6cgzO7DzTlfxkw"
       },
       {
-        "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-        "views": 2737380,
-        "views_per_hour": 5189.3,
-        "outlier_multiplier": 30.3,
-        "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
+        "title": "CODA #comedy #comedyfilms #drama  #movie #film #kdrama #movieclips #tvshow #horror #movierecap",
+        "views": 1000351,
+        "views_per_hour": 1550.7,
+        "outlier_multiplier": 120.37,
+        "source_handle": "UCKxuUF0lC6cgzO7DzTlfxkw"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
