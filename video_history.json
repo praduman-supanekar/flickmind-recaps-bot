@@ -260,7 +260,7 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 1,
+    "views": 2,
     "published_at": "2026-12-25T15:45:08.117876+00:00"
   },
   {
@@ -332,7 +332,19 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "guy_noir",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 2,
     "published_at": "2026-12-31T15:44:14.527390+00:00"
+  },
+  {
+    "video_id": "8_LK9mkSvWM",
+    "title": "The Locked Envelope That Flipped the Deal in 10 Seconds 🕒 #Shorts",
+    "pillar": "survival_mindgame",
+    "topic": "sealed-envelope-deal-flip",
+    "cast_archetype": "latino_mechanic_m",
+    "visual_style": "overcast_scandi_daylight",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2027-01-01T15:44:57.336198+00:00"
   }
 ]
