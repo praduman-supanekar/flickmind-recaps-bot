@@ -296,7 +296,7 @@
     "visual_style": "golden_hour_anamorphic",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 1,
+    "views": 3,
     "published_at": "2026-12-28T15:44:22.820309+00:00"
   },
   {
@@ -344,7 +344,19 @@
     "visual_style": "overcast_scandi_daylight",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 1,
     "published_at": "2027-01-01T15:44:57.336198+00:00"
+  },
+  {
+    "video_id": "FlcrCapEyRU",
+    "title": "Glitching RFID Tag Reveals a Spy Ring 🕵️‍♀️ #Shorts",
+    "pillar": "delivery_mystery",
+    "topic": "glitching-rfid-spy-ring",
+    "cast_archetype": "south_asian_surgeon_f",
+    "visual_style": "high_contrast_neo_noir",
+    "voice_profile": "steffan_thriller",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2027-01-02T15:44:07.091116+00:00"
   }
 ]
